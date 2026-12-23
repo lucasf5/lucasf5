@@ -4,7 +4,7 @@
 
 Trabalho com produtos web desde 2016, do front-end ao back-end. Hoje também construo agentes de IA e automações com LLMs, tanto em produto quanto no dia a dia de times de engenharia. Moro em Fortaleza, CE, e trabalho remoto.
 
-[LinkedIn](https://www.linkedin.com/in/lucasfpnt) · [lucasfpnt@gmail.com](mailto:lucasfpnt@gmail.com)
+[Currículo e portfólio](https://agora.api.br/curriculo) · [LinkedIn](https://www.linkedin.com/in/lucasfpnt) · [lucasfpnt@gmail.com](mailto:lucasfpnt@gmail.com)
 
 ## Resultados
 
