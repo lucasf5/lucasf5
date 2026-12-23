@@ -1,53 +1,42 @@
-Sou desenvolvedor Full Stack com mais de 6 anos de experiência, apaixonado por criar soluções escaláveis, de alta performance e com foco em qualidade. Ao longo da minha carreira, participei de projetos internacionais desafiadores, sempre buscando utilizar as melhores práticas de desenvolvimento e as tecnologias mais recentes. Com expertise em ReactJS e NodeJS, estou em constante evolução, aprimorando minhas habilidades e compartilhando conhecimento com a comunidade.
+# Lucas Ferreira Pinto
 
-Habilidades Técnicas:
+**Desenvolvedor Full Stack Sênior: React, TypeScript, Next.js, Node.js, Go e Vue.js. Agentes de IA e LLMs.**
 
-Front-end:
+Trabalho com produtos web desde 2018, do front-end ao back-end. Hoje também construo agentes de IA e automações com LLMs, tanto em produto quanto no dia a dia de times de engenharia. Moro em Fortaleza, CE, e trabalho remoto.
 
-- Frameworks e Bibliotecas: React.js, Next.js, JavaScript (ES6+), TypeScript
-- Estilização: Tailwind CSS, Bootstrap, Bulma, SASS, LESS, Styled-Components
-- Design Systems: Material UI, React Bootstrap, Atomize
-- Web Standards: HTML5, CSS3, Design Responsivo
-- Gerenciamento de Estado: Redux, Zustand, Context API
+[LinkedIn](https://www.linkedin.com/in/lucasfpnt) · [lucasfpnt@gmail.com](mailto:lucasfpnt@gmail.com)
 
-Back-end:
+## Resultados
 
-- Linguagens e Frameworks: Node.js (Express, NestJS, Fastify), Golang, Python (Django)
-- APIs: REST, GraphQL, GRPC, WebSockets
-- Bancos de Dados: SQL (PostgreSQL, MySQL), NoSQL (MongoDB, Redis)
-- ORMs e ODMs: Sequelize, Prisma, TypeORM, GORM
-- Autenticação e Autorização: JWT, OAuth, Passport.js
+- **Amaggi, Front-end Sênior (2024 a 2026).** Liderei a migração de 6 aplicações React para TypeScript e Tailwind CSS, com mais de 540 pull requests entregues. Criei agentes de IA e robôs de automação para o time.
+- **NSH Technologies, Full Stack (2021 a 2024).** Integrei o Pix parcelado ao checkout no Salesforce Commerce Cloud: 12 mil transações em 3 meses e conversão cerca de 9% maior.
+- **DIO, Full Stack (2018 a 2021).** Reescrevi a correção automática dos desafios de código, de cerca de 40 segundos para menos de 5, em uma plataforma com picos de 30 mil alunos simultâneos.
 
-Princípios e Arquitetura de Software:
+## Projetos
 
-- SOLID: Aplicação de princípios para código limpo e de fácil manutenção
-- Domain-Driven Design (DDD): Estruturação de domínios complexos
-- Clean Architecture: Criação de arquiteturas escaláveis e modulares
-- Microservices: Desenvolvimento de serviços desacoplados e independentes
-- CQRS e Event Sourcing: Implementação de padrões avançados para sistemas complexos
+| Projeto | O que é | Tecnologias |
+| --- | --- | --- |
+| [clausewise](https://github.com/lucasf5/clausewise) | Revisão de contratos com classificação de risco, busca híbrida e respostas com base no documento | Python, FastAPI, React, pgvector |
+| [slotwise](https://github.com/lucasf5/slotwise) | Agendamento para várias empresas, com cobrança por Pix e lembretes | PHP, Laravel, React, PostgreSQL |
+| [memorare](https://github.com/lucasf5/memorare) | Estudo com repetição espaçada e agendador FSRS-5 escrito do zero | Python, FastAPI, React, TypeScript |
 
-DevOps e Infraestrutura:
+## Tecnologias
 
-- Contêineres e Orquestração: Docker, Docker Compose, Kubernetes
-- Integração e Entrega Contínua (CI/CD): GitHub Actions, Jenkins, Git
+| Área | Ferramentas |
+| --- | --- |
+| Linguagens | TypeScript, JavaScript, Go, Python, PHP |
+| Front-end | React, Next.js, Vue.js, Vite, Redux, Tailwind CSS, Material UI |
+| Back-end | Node.js, Express, Fastify, REST, GraphQL, gRPC |
+| IA | Agentes, integração de LLMs, MCP, engenharia de prompt, automação de fluxos |
+| Dados | PostgreSQL, MongoDB, MySQL |
+| Infraestrutura | AWS, Docker, GitHub Actions, Azure DevOps |
+| Práticas | Clean Architecture, DDD, TDD, code review |
 
-Outras habilidades:
+## Formação
 
-- Controle de versão: Git, Gitflow, Monorepo (Nx, Lerna)
-- Metodologias ágeis: Scrum, Kanban, Lean
-- Documentação: Swagger, OpenAPI, Postman
-- Ferramentas de Desenvolvimento: VSCode, WebStorm, Docker Compose
-<br>
+- Pós-graduação em Inteligência Artificial Aplicada, PUCRS
+- Engenharia de Software, Unifanor Wyden
+- Engenharia de Telecomunicações, UFC
+- Certificações Oracle: AI Foundations, Generative AI Professional, Data Science Professional e AI Vector Search
 
-<sup>*WakaTime started counting from Nov 11 2021</sup>
-<br>
-  <a href="https://wakatime.com/@aee21ad7-c3b0-4275-bbf9-9a934c5de781">
-    <img src="https://wakatime.com/badge/user/aee21ad7-c3b0-4275-bbf9-9a934c5de781.svg" alt="Lucas Ferreira's WakaTime">
-  </a>
-<div align="center">
-  <a href="https://www.linkedin.com/in/lucasfpnt" target="_blank" rel="external"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Linkedin"></a>
-  <a href="mailto:lucasfpnt@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="http://lucasferreira.me/Portfolio/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139" alt="Portolio"></a> 
-</div>
-<br>
-</div>
+**Idiomas:** português nativo, italiano fluente, espanhol avançado, inglês, francês e grego intermediários.
